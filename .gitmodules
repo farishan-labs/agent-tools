@@ -1,0 +1,3 @@
+[submodule "agent-time"]
+	path = agent-time
+	url = git@github.com:farishan-labs/agent-time.git
